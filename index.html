@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="todo-container">
+
+    <div class="header">
+
+        <div class="title-icon">
+            <i class="bx bx-task"></i>
+        </div>
+
+        <div>
+            <h1>My To-Do List</h1>
+            <p>Stay productive and get things done ✨</p>
+        </div>
+
+    </div>
+
+    <div class="input-section">
+
+        <div class="input-box">
+            <i class="bx bx-pencil"></i>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What do you need to do?"
+            >
+        </div>
+
+        <button id="addTaskBtn">
+            <i class="bx bx-plus"></i>
+            Add Task
+        </button>
+
+    </div>
+
+    <div class="filter-section">
+
+        <div class="filter-title">
+            <i class="bx bx-filter"></i>
+            <label for="filter">Show tasks</label>
+        </div>
+
+        <select id="filter">
+            <option value="all">All Tasks</option>
+            <option value="completed">Completed</option>
+            <option value="pending">Pending</option>
+        </select>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="task-summary">
+        <i class="bx bx-bar-chart-alt-2"></i>
+        <p id="taskCount">0 tasks</p>
+    </div>
+    <div class="progress-section">
+    <div class="progress-info">
+        <span>Progress</span>
+        <span id="progressText">0%</span>
+    </div>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+</div>
+
+    <div class="motivation">
+        <span>📚</span>
+        <p>Small steps, big results!</p>
+        <span>✨</span>
+    </div>
+
+</div>
+
+<script src="java.js"></script>
+
+</body>
+</html>
